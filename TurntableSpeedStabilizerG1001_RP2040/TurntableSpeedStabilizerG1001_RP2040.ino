@@ -92,11 +92,11 @@ const uint16_t STROBE_FADE_MS    = 25;
 uint16_t strobeLevel = 0;
 unsigned long strobeStepMs = 0;
 
-const float TARGET_33 = 4825.5f;
-const float TARGET_45 = 6529.6f;
+const float TARGET_33 = 4823.1f;
+const float TARGET_45 = 6526.3f;
 
-const float KP_NORMAL = 1.5f;
-const float KI_PWM    = 0.45f;
+const float KP_NORMAL = 1.6f;
+const float KI_PWM    = 0.4f;
 const float I_CLAMP   = 190.0f;
 const float GATE_I    = 150.0f;
 float integralPWM = 0.0f;
