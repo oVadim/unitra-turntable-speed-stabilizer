@@ -1,2 +1,8 @@
 # unitra-turntable-speed-stabilizer
-Unitra G-1001 turntable speed stabilizer on RP2040 and Arduino
+Unitra G1001 turntable speed stabilizer on RP2040 and Arduino
+
+Стабилизатор скорости вращения диска ЭПУ Unitra G1001 Вега ЭП-122С.
+Крыльчатка с 6 шторками. Проверено на Arduino Nano и Raspberry Pi Pico RP2040.
+Других работающих подобных схем я не нашёл. Стробоскоп зажигается при захвате.
+Есть подстройка +-3%, выключается в крайнем положении. Скорость удерживается 
+при протирке пластинки и автостопе.
